@@ -3,3 +3,4 @@ Devnewline
 Master conflict
 new line
 hello World
+Hello World
